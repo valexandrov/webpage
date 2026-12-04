@@ -5,6 +5,8 @@ image: images/batteries.jpg
 description:
 ---
 
+### Batteries
+
 {%
   include figure.html
   image="images/batteries.jpg"
