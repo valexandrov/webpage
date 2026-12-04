@@ -10,7 +10,7 @@ description:
 {%
   include figure.html
   image="images/batteries.jpg"
-  height="200px"
+  height="300px"
 %}
 
 In the area of rechargeable solid-state batteries, we are interested in theoretical understanding of interfacial properties of Li and beyond-Li cathode materials. Our current focus is on unveiling degradation mechanisms of electrode materials in both aqueous and organic media. Our studies are expected to shed more light onto basic electrochemical properties of battery materials that would enable higher energy densities, increased charging speed and longer lifespan.  
