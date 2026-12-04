@@ -5,6 +5,8 @@ image: images/ML.png
 description:
 ---
 
+### Machine Learning Materials Discovery
+
 {%
   include figure.html
   image="images/ML.png"
