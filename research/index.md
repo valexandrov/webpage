@@ -19,6 +19,8 @@ Our research is in the field of computational electrochemistry and revolves arou
 
 {% include list.html component="card" data="projects" filters="group: ongoing-2" %}
 
+{% include list.html component="card" data="projects" filters="group: ongoing-3" %}
+
 {% include section.html %}
 
 ## Previous Projects
