@@ -5,6 +5,8 @@ image: images/electrocatalysis.png
 description:
 ---
 
+### Electrocatalysis
+
 {%
   include figure.html
   image="images/electrocatalysis.png"
